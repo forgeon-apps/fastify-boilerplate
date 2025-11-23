@@ -1,0 +1,15 @@
+{
+  "name": "forgeon-fastify-boilerplate",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "repository": "https://github.com/forgeon-apps/fastify-boilerplate.git",
+  "type": "module",
+  "scripts": {
+    "dev": "node ./api/server.mjs",
+    "start": "node ./api/server.mjs"
+  },
+  "dependencies": {
+    "fastify": "^4.25.2"
+  }
+}
